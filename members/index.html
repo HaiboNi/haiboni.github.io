@@ -220,6 +220,20 @@ We welcome motivated people from all research, educational, and cultural backgro
 {% endfor %}
 {% endfor %}
 
+{% assign alumni = site.alumni | sort: "startdate" %}
+{% if alumni.size > 0 %}
+<h2 class="member-section-title">Alumni</h2>
+{% for member in alumni %}
+<div id="{{member.name}}" class="member-compact" style="padding-top: 60px; margin-top: -60px;">
+    <div class="member-compact-name"><strong>{{member.name}}</strong></div>
+    <div class="member-compact-meta">Former {{member.position}}</div>
+    {% if member.description %}
+    <div class="member-compact-meta">{{member.description | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+    {% endif %}
+</div>
+{% endfor %}
+{% endif %}
+
 <hr>
 
 <!-- <div>

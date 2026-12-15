@@ -87,8 +87,10 @@ group: openings
 <h1>Openings</h1>
 
 <p class="openings-intro">
-欢迎对数字心脏、数字孪生、复杂器官系统建模、人工智能和计算医学感兴趣的青年学者与研究人员加入团队。以下岗位信息根据现有招聘材料整理，便于在线浏览与持续更新。
+欢迎对数字心脏、数字孪生、复杂器官系统建模、人工智能和计算医学感兴趣的青年学者与研究人员加入团队。
 </p>
+
+<p class="opening-meta">最后更新 / Last updated: <time datetime="2026-12-14">2026-12-14</time></p>
 
 <p class="openings-intro">
 We welcome motivated people from all research, educational, and cultural backgrounds. Our team values curiosity, rigor, openness, and mutual respect, and we believe that diverse perspectives strengthen how we ask questions, build collaborations, and advance digital heart research. We especially welcome trainees and collaborators who are excited to work across disciplines and bring new ideas into medicine, engineering, computation, and AI.
@@ -135,7 +137,7 @@ We welcome motivated people from all research, educational, and cultural backgro
 
   <div class="opening-contact">
     <p><strong>团队网站：</strong> <a href="https://haiboni.github.io">haiboni.github.io</a>；<a href="https://med.nju.edu.cn/nhb2/main.htm">NJU Medical School</a>；<a href="https://emg-nju.github.io/Homepage/">Engineering Medicine Research Group</a></p>
-    <p><strong>联系方式：</strong> 欢迎将个人简历发送至 <a href="mailto:15615569565@163.com">15615569565@163.com</a>，并抄送至 <a href="mailto:hni@nju.edu.cn">hni@nju.edu.cn</a>。</p>
+    <p><strong>联系方式：</strong> 欢迎将个人简历发送至 <a href="mailto:hni@nju.edu.cn">hni@nju.edu.cn</a>。</p>
   </div>
 </section>
 
@@ -205,7 +207,7 @@ We welcome motivated people from all research, educational, and cultural backgro
   </div>
 
   <div class="opening-contact">
-    <p><strong>联系方式：</strong> 欢迎咨询并投递简历至 <a href="mailto:15615569565@163.com">15615569565@163.com</a>，并抄送至 <a href="mailto:hni@nju.edu.cn">hni@nju.edu.cn</a>。</p>
+    <p><strong>联系方式：</strong> 欢迎咨询并投递简历至 <a href="mailto:hni@nju.edu.cn">hni@nju.edu.cn</a>。</p>
   </div>
 </section>
 

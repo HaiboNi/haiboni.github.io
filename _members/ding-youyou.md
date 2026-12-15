@@ -1,9 +1,9 @@
 ---
 name: 丁优优
-startdate: [2025-12-01]
+startdate: [2026-09-01]
 enddate: []
-position: Undergraduate Student
+position: Master's Student
 display: compact
 sort_order: 610
-description: "Research interest: AI + medical imaging. Joined: Dec 2025."
+description: "Research interest: AI + medical imaging. Master's start: Sep 2026."
 ---
