@@ -34,7 +34,11 @@ Welcome to my webpage. I am an Associate Professor at the Medical School of Nanj
 {: .postsfont}
 [查看招聘信息 / View openings](/openings)
 
+{: .postsfont}
+**现招收2027年入学博士研究生，申请截止日期：2026年12月28日。**
 
+{: .postsfont}
+**Ph.D. openings for 2027 entry. Application deadline: December 28, 2026.**
 
 <img class="img-fluid home-recruiting-image" src="/WeAreRcruiting.png" alt="Recruiting banner" HSPACE="0" VSPACE="10" >  
 
